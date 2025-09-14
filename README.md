@@ -2,6 +2,9 @@
 
 A modern, intuitive React Native shopping list app built with Expo that helps you organize and track your shopping items efficiently.
 
+<img width="634" height="1258" alt="image" src="https://github.com/user-attachments/assets/b548dd39-c1b1-4aa4-b3de-2573e7d57f92" />
+
+
 ## ✨ Features
 
 ### 📝 Item Management
